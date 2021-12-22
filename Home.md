@@ -12,5 +12,9 @@ This project is about directed weighted graphs. Directed weighted graphs are (si
 
 We were asked to implement two interfaces, The first is  GraphAlgoInterface that concluded all the algorithms that needed to be run on the graph, and the second is the GraphInterface which concluded all the settings and the data structure of the graph.
 
-You can read more about each interface and its implementation in the next pages.  
+You can read more about each interface and its implementation in the next pages.
+
+We inserted the data of the graphs from json files, and we used the json library of python.
+You can see examples for those files in here - [https://github.com/Ofiregev/Ex3_oop/tree/main/data](json examples) 
+  
 
