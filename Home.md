@@ -15,6 +15,6 @@ We were asked to implement two interfaces, The first is  GraphAlgoInterface that
 You can read more about each interface and its implementation in the next pages.
 
 We inserted the data of the graphs from json files, and we used the json library of python.
-You can see examples for those files in here - [https://github.com/Ofiregev/Ex3_oop/tree/main/data](json examples) 
+You can see examples for those files in here -[json files examples](https://github.com/Ofiregev/Ex3_oop/tree/main/data)
   
 
