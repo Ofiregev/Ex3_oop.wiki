@@ -6,7 +6,7 @@
 
  each key is a node id and each value is a node data (e.g {0:(id: 0,  pos:(1,1,1))
 
- This class seva all the basic data about the inserted graph and it alloed for the user to add and remove edges and nodes.
+ This class saves all the basic data about the inserted graph and it alloed for the user to add and remove edges and nodes.
 
 
 ***
