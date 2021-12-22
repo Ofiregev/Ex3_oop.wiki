@@ -5,7 +5,7 @@ It simply a python version for the former assignment (see Ex2_assignment)
 
 @auther Aviad Gilboa & Ofir Regev
 
-**### Ex3** 
+Ex3
 
 This project is about directed weighted graphs. Directed weighted graphs are (simple) directed graphs with weights assigned to their arrows.
 
