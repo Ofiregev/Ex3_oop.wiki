@@ -1,0 +1,15 @@
+This project is the third assignment in the Object Oriented course.
+
+It simply a python version for the former assignment (see [Ex2 assignment](https://github.com/Ofiregev/Ex2_oop))
+![Python](data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxIREA4QEBAVEBAVEA8WDxYVEBUPDxUVFREWFxUVFRUYHSggGBolHRUWITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGxAQGy8lICUtLi0tLS0tLS0tLTUtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIAOEA4QMBIgACEQEDEQH/xAAcAAEAAgIDAQAAAAAAAAAAAAAABAUBBgIDBwj/xABPEAABAwIACAgJBwoFBAMAAAABAAIDBBEFBhIhMVFhcRMiQVOBkaHRFBUWMlKSsbLBByM0QlRykzNic4KjwtLh4vBDY3SUoiU1s+MXw/H/xAAaAQEAAgMBAAAAAAAAAAAAAAAAAgMBBAUG/8QAOxEAAgECAgUKBAQFBQAAAAAAAAECAxEEEiExQVGhBRMUMmFxkbHR8CJSgcEVM0LhFnKisvEGJDREgv/aAAwDAQACEQMRAD8A9xREQBERAEREAREQBF1SytY0ue4NaAS4khrQBpJJ0BefYw/KhDESyjZ4S8f4jiWQDd9Z/YNRUowcnZEZSUdZ6Mq7CGGqan/L1MUR1Pla13Q0m5XhWF8cq6pvwlS5rD9SI8DHu4ucj7xKpoaR787GON+W2brV6wz2soeI3I9xqPlHway44dzyPRhlI6HFoB61CPyqUA0MnO6JvxevKGYEmOkNbvd3XXaMASemz/kfgrOjxIdIkerxfKhg86TKzfCT7pKs6PHfB0vm1kbf0l4D+0AXibsAy8jmHpI+CjS4Kmb9QncQ7sGdYeHiFiJH0pDK14DmODmnQWkOB6QuxfMdHVzU7rxSSQP5chzoz0gaelbpgH5UaqIhtU0VUfK4ARTjbccV24gb1VLDtamWxrp61Y9oRVOAcYKetj4SnkyrWy2niyMOpzeTfoPISrZUNW1l6d9QREQBERAEREAREQBERAEREAREQBERAFFr6)
+
+@auther Aviad Gilboa & Ofir Regev
+
+Ex3
+
+This project is about directed weighted graphs. Directed weighted graphs are (simple) directed graphs with weights assigned to their arrows.
+
+We were asked to implement two interfaces, The first is  GraphAlgoInterface that concluded all the algorithms that needed to be run on the graph, and the second is the GraphInterface which concluded all the settings and the data structure of the graph.
+
+You can read more about each interface and its implementation in the next pages.  
+
