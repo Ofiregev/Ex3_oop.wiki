@@ -1,4 +1,4 @@
-**Digraph class**
+### Digraph class
 
  This class implements the GraphInterface.
 
@@ -11,14 +11,14 @@
 
 ***
 
-**Node class**
+### Node class
 
  Each node, without its id and position, has two dictionaries of edges.
  One- “inEdge” saves for every node the destination of the edge that goes from it and holds its weight.And the other one is “outEdge” that saves for every node the src of the edge that goes to it, and its weight.
 
 ***
 
-**Edge class**
+### Edge class
 
 The Edge object has 3 arguments:
 The source node.
@@ -29,7 +29,7 @@ Each edge is saved in the feet node and the fit dictionary (inEdge,outEdge..)
 
 ***
 
-**GraphAlgo class**
+### GraphAlgo class
 
 This class implements GraphAlgoInterface.
 
