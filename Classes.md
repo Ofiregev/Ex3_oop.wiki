@@ -26,11 +26,11 @@ each dictionary of the edge save the for other id node in the edge  and the weig
 
 ### Edge class
 
-The Edge object has 3 arguments:
-The source node.
-The destination node.
-The weight of the edge.
-Each edge is saved in the feet node and the fit dictionary (inEdge,outEdge..)
+The Edge object has 3 arguments:  
+The source node.  
+The destination node.  
+The weight of the edge.  
+Each edge is saved in the feet node and the fit dictionary (inEdge,outEdge..)  
 
 
 ***
