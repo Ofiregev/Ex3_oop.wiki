@@ -1,22 +1,26 @@
 **UML diagram of the classes**
-
-### Digraph class
+in our project we run 3 main classes:
+### 1: Digraph class
 
  This class implements the GraphInterface.
 
- We decided to match this object with a dictionary data structure for saving all the data of the graph.
-
+it save every list of the vertexs that exist in the graph. 
+ We decided to match this object with a dictionary data structure for access to every node information with his exclusive key by O(1) Complexity.
  each key is a node id and each value is a node data (e.g {0:(id: 0,  pos:(1,1,1))
-
  This class saves all the basic data about the inserted graph and it alloed for the user to add and remove edges and nodes.
 
 
 ***
 
 ### Node class
+Node represent the details about each vertex.  
+ Each node, contaion its id (an int number) and position (string: "x value, y value,z value")
+and has two dictionaries of edges:
+1)  “inEdge”: saves for every node the destination of the edge that goes from it and holds its weight.
+2) “outEdge”: saves for every node the src of the edge that goes to it, and its weight.  
 
- Each node, without its id and position, has two dictionaries of edges.
- One- “inEdge” saves for every node the destination of the edge that goes from it and holds its weight.And the other one is “outEdge” that saves for every node the src of the edge that goes to it, and its weight.
+each dictionary of the edge save the for other id node in the edge  and the weight of the edge 
+(e.g Node 1 {3:4.56, 0:7.98})
 
 ***
 
@@ -24,8 +28,8 @@
 
 The Edge object has 3 arguments:
 The source node.
-The destination node
-The weight of the edge
+The destination node.
+The weight of the edge.
 Each edge is saved in the feet node and the fit dictionary (inEdge,outEdge..)
 
 
@@ -39,12 +43,23 @@ As we mention in the home page, it concluded all the algorithms that needed to b
 
 The algorithms:
 
-     ShortestPath-returns the shortest path fron node id1 to node id2 using Dijkstra’s Algorithm.
+1. ShortestPath- returns the shortest path from node id1 to node id2 using Dijkstra’s Algorithm.
+(all The edge has positive values).
 
-     TSP - finds the shortest path that visits all the nodes in the graph.
+2. TSP - finds the shortest path that visits each node we get as input from the customer and returns to the start node. 
+for each node we use Dijkstra’s Algorithm to find the short path for each other node.
+Then we use a greedy algorithm to find the next closest node from the list to move.
+we try every node from the list to be the first of the permutation and take the min weight permutations we discover
 
-     centerPoint-finds the node that has the shortest distance to its farthest node
 
+3. centerPoint- this algorithm finds the node that has the shortest distance to its farthest node
+it will be called the center of the graph.
+To find this node we run over each node and find with the Dijkstra’s Algorithm the max weight path for the other node. it’s discover the node that has  this minimum path and define it the center of our graph
+
+
+***
+
+### Uml Diagram
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/NWTbp12/Ex3UML.png" alt="Ex3UML" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
 
