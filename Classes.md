@@ -13,11 +13,12 @@ This class saves all the basic data about the inserted graph and it alloed for t
 
 ### Node class
 Node represent the details about each vertex.    
-Each node contains its id (an int number)    
-and position (string: "x value, y value,z value")  
-and has two dictionaries of edges:
-1)  “inEdge”: saves for every node the destination of the edge that goes from it and holds its weight.  
-2) “outEdge”: saves for every node the src of the edge that goes to it, and its weight.    
+Each node contains:  
+1) id (an int number)      
+2) position (string: "x value, y value,z value")   
+and has two dictionaries of edges:  
+I)  “inEdge”: saves for every node the destination of the edge that goes from it and holds its weight.  
+II) “outEdge”: saves for every node the src of the edge that goes to it, and its weight.    
 
 each dictionary of the edge save the for other id node in the edge  and the weight of the edge 
 (e.g Node 1 {3:4.56, 0:7.98})
