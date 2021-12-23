@@ -1,3 +1,5 @@
+we test our programs on hp computer 8Gb ram intel core i5 1.19 Ghz.
+
 
 ### Python results
 
