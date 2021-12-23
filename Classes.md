@@ -1,10 +1,5 @@
 **UML diagram of the classes**
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/NWTbp12/Ex3UML.png" alt="Ex3UML" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
-
-
-
-The green point represt the function from the feet interface and the clack ones represent the functions that added by us.
 ### Digraph class
 
  This class implements the GraphInterface.
@@ -49,6 +44,13 @@ The algorithms:
      TSP - finds the shortest path that visits all the nodes in the graph.
 
      centerPoint-finds the node that has the shortest distance to its farthest node
+
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/NWTbp12/Ex3UML.png" alt="Ex3UML" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
+
+
+
+The green point represt the function from the feet interface and the clack ones represent the functions that added by us.
 
 
 
