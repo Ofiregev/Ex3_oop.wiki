@@ -44,16 +44,16 @@ As we mention in the home page, it concluded all the algorithms that needed to b
 
 The algorithms:
 
-1. ShortestPath- returns the shortest path from node id1 to node id2 using Dijkstra’s Algorithm.
+1. [ShortestPath](https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm)- returns the shortest path from node id1 to node id2 using Dijkstra’s Algorithm.
 (all The edge has positive values).
 
-2. TSP - finds the shortest path that visits each node we get as input from the customer and returns to the start node.   
+2. [TSP](https://en.wikipedia.org/wiki/Travelling_salesman_problem) - finds the shortest path that visits each node we get as input from the customer and returns to the start node.   
 for each node we use Dijkstra’s Algorithm to find the short path for each other node.  
 Then we use a greedy algorithm to find the next closest node from the list to move.  
 we try every node from the list to be the first of the permutation and take the min weight permutations we discover.  
 
 
-3. centerPoint- this algorithm finds the node that has the shortest distance to its farthest node
+3. [centerPoint](https://en.wikipedia.org/wiki/Facility_location_problem)-  this algorithm finds the node that has the shortest distance to its farthest node
 it will be called the center of the graph.  
 To find this node we run over each node and find with the Dijkstra’s Algorithm the max weight path for the other node.  
 it’s discover the node that has  this minimum path and define it the center of our graph
