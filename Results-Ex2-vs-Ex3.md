@@ -4,7 +4,7 @@ we test our programs on hp computer 8Gb ram intel core i5 1.19 Ghz.
 ### Python results
 
 
-<a href="https://ibb.co/XZVQMCr"><img src="https://i.ibb.co/vxDFRj6/res.jpg" alt="res" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'> </a><br />
+<a href="https://ibb.co/7bXpSb6"><img src="https://i.ibb.co/fQ2NXQP/l.jpg" alt="l" border="0"></a>
 
 ### Jave results
 
