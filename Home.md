@@ -2,7 +2,7 @@ This project is the third assignment in the Object Oriented course.
 
 It simply a python version for the former assignment (see [Ex2 assignment](https://github.com/Ofiregev/Ex2_oop))
 
-![Python](https://lh3.googleusercontent.com/proxy/HtKn2OoTKoDINNypf3044VN4weBiphIdqLsjc3GHF3voGU0NdyiUfxTcVI6lixNBMLaCDAZK28NYC_kXVx0eUDYzgsssv5b7QImShCFAqjn_00QK-E3yrxODArDbq6plNXqy8ix9NlJFsIDHG833A8nglpD2ehC1RXdm)
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/ZmFcW5f/py.png" alt="py" border="0"></a>
 
 @Authers Aviad Gilboa & Ofir Regev
 
