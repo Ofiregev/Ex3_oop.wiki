@@ -1,4 +1,4 @@
-in our project we run 3 main classes:  
+in our project we run 4 main classes:  
 ### 1: Digraph class
 
  This class implements the GraphInterface.
@@ -11,7 +11,7 @@ This class saves all the basic data about the inserted graph and it alloed for t
 
 ***
 
-### Node class
+###2:  Node class
 Node represent the details about each vertex.    
 Each node contains:  
 1) id (an int number)      
@@ -25,7 +25,7 @@ each dictionary of the edge save the for other id node in the edge  and the weig
 
 ***
 
-### Edge class
+###3: Edge class
 
 The Edge object has 3 arguments:  
 The source node.  
@@ -36,7 +36,7 @@ Each edge is saved in the feet node and the fit dictionary (inEdge,outEdge..)
 
 ***
 
-### GraphAlgo class
+###4: GraphAlgo class
 
 This class implements GraphAlgoInterface.  
 
