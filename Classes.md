@@ -31,7 +31,7 @@ The Edge object has 3 arguments:
 The source node.  
 The destination node.  
 The weight of the edge.  
-Each edge is saved in the feet node and the fit dictionary (inEdge,outEdge..)  
+Each edge is saved in the fit node and the fit dictionary (inEdge,outEdge..)  
 
 
 ***
@@ -67,7 +67,7 @@ it’s discover the node that has  this minimum path and define it the center of
 
 
 
-The green point represt the function from the feet interface and the clack ones represent the functions that added by us.
+The green point represt the function from the fit interface and the clack ones represent the functions that added by us.
 
 
 
