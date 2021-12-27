@@ -60,7 +60,8 @@ it’s discover the node that has  this minimum path and define it the center of
 
 
 ***
-
+### 4: Tests class
+we use unitest to check our functions about the graph, you can see our tests in this [Link](https://github.com/Ofiregev/Ex3_oop/tree/main/Tests)
 ### Uml Diagram
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/NWTbp12/Ex3UML.png" alt="Ex3UML" border="0"></a><br /><a target='_blank' href='https://imgbb.com/'></a><br />
